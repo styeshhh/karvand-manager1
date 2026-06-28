@@ -1,0 +1,47 @@
+{
+    "bootcamp": {
+        "title": "Karvand Python",
+        "year": 2026
+    },
+    "karvands": [
+        {
+            "id": 1,
+            "full_name": "Setayesh",
+            "email": "styesh@gmail.com",
+            "city": "Tehran",
+            "education": {
+                "degree": "Associate",
+                "field": "Computer"
+            },
+            "skills": [
+                {
+                    "name": "Python",
+                    "level": "80",
+                    "score": 65
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "full_name": "Bita",
+            "email": "bita@gmail.com",
+            "city": "Tehran",
+            "education": {
+                "degree": "Master",
+                "field": "Genetics"
+            },
+            "skills": [
+                {
+                    "name": "Python",
+                    "level": "90",
+                    "score": 100
+                },
+                {
+                    "name": "c#",
+                    "level": "80",
+                    "score": 100
+                }
+            ]
+        }
+    ]
+}
