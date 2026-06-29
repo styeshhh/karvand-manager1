@@ -5,7 +5,7 @@ what is your choice ?
 1)Add user
 2)Show users
 3)Search users(by id)
-4)Search users by skills
+4)Search users (by skills)
 5)Edit users info
 6)Delete user
 7)Report
@@ -82,6 +82,37 @@ def show_users():
 
     return result
 
+def search_user_byId(id):
+    result = ""
+    for user in data['karvands']:
+        if id == int(user["id"]):
+            
+                result += f"Full name: {user['full_name']}\n"
+                result += f"Email: {user['email']}\n"
+                result += f"City: {user['city']}\n"
+                result += f"Degree: {user['education']['degree']}\n"
+                result += f"Field: {user['education']['field']}\n"
+                result += "Skills:\n"
+                for skill in user["skills"]:
+                    result += f"   {skill['name']} - {skill['level']} - {skill['score']}\n"
+
+                return result
+    else: 
+        return "No such ID have been registered"
+
+def search_user_bySkill(skill):
+    users = []
+
+    for user in data["karvands"]:
+        for user_skill in user["skills"]:
+            if skill.strip() == user_skill["name"]:
+                users.append(user["full_name"])
+
+    
+    return users
+
+    
+    
 while (True):
     choice = input(msg)
     if choice == "1":
@@ -90,7 +121,6 @@ while (True):
         city = input ("Your city : ")
         e_degree = input("Your education degree : ")
         e_field = input("Your education field : ")
-
         skills =[]
         while (True):
             s_name = input("Your skill name : ")
@@ -100,8 +130,8 @@ while (True):
                 print("You must enter a value between 0 and 100.")
                 s_score = int(input("Your skill score (0 to 100): "))
             skills.append({
-            "name": s_name,
-            "level": s_level,
+            "name": s_name.lower(),
+            "level": s_level.lower(),
             "score": s_score
             })
 
@@ -111,17 +141,27 @@ while (True):
                 break
         
         print(add_user(
-            full_name,
-            email,
-            city,
-            e_degree,
-            e_field,
-            skills
+            full_name.lower(),
+            email.lower(),
+            city.lower(),
+            e_degree.lower(),
+            e_field.lower(),
+            skills,
         )) 
 
     elif choice == "2":
-        print("here is your Users:")
         print(show_users())
+    elif choice == "3":
+        id = int(input("Enter the user's ID you want to search for : "))
+        print(search_user_byId(id))
+    elif choice == "4":
+        skill = input("Enter the skill you want to search for :")
+        users = search_user_bySkill(skill)
+        if users :
+            print(f"Name(s) : {' and '.join(users)}")
+        else :
+            print("No user have this skill")
+        
         
 
 
