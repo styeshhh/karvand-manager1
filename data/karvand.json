@@ -6,40 +6,50 @@
     "karvands": [
         {
             "id": 1,
-            "full_name": "Setayesh",
-            "email": "styesh@gmail.com",
-            "city": "Tehran",
+            "full_name": "setayesh",
+            "email": "hajavaristyesh@gmail.com",
+            "city": "tehran",
             "education": {
-                "degree": "Associate",
-                "field": "Computer"
+                "degree": "associate degree",
+                "field": "computer"
             },
             "skills": [
                 {
-                    "name": "Python",
-                    "level": "80",
-                    "score": 65
+                    "name": "python",
+                    "level": "junior",
+                    "score": 80
+                },
+                {
+                    "name": "git",
+                    "level": "junior",
+                    "score": 40
                 }
             ]
         },
         {
             "id": 2,
-            "full_name": "Bita",
+            "full_name": "bita",
             "email": "bita@gmail.com",
-            "city": "Tehran",
+            "city": "tehran",
             "education": {
-                "degree": "Master",
-                "field": "Genetics"
+                "degree": "master degree",
+                "field": "genetics"
             },
             "skills": [
                 {
-                    "name": "Python",
-                    "level": "90",
-                    "score": 100
+                    "name": "python",
+                    "level": "junior",
+                    "score": 90
                 },
                 {
                     "name": "c#",
-                    "level": "80",
-                    "score": 100
+                    "level": "senior",
+                    "score": 90
+                },
+                {
+                    "name": "git",
+                    "level": "junior",
+                    "score": 60
                 }
             ]
         }

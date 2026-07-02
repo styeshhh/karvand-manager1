@@ -1,0 +1,14 @@
+{
+    "total_karvands": 2,
+    "total_skills": 5,
+    "average_skill_score": 72.0,
+    "cities": [
+        "tehran",
+        "tehran"
+    ],
+    "unique_skills": [
+        "python",
+        "git",
+        "c#"
+    ]
+}
